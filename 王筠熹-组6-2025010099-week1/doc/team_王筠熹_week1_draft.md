@@ -1,4 +1,6 @@
 # Week1 实验报告
+**GitHub仓库链接**
+https://github.com/YunxiWang-coder/week1
 
 ## 1. 实验任务
 
